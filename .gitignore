@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+*.h5
+*.keras
+.streamlit/secrets.toml
